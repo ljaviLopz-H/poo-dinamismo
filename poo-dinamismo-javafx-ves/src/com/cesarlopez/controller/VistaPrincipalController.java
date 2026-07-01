@@ -1,5 +1,5 @@
 
-package com.kennethvelasquez.controller;
+package com.cesarlopez.controller;
 
 import com.kennethvelasquez.view.RegistroView;
 import com.kennethvelasquez.view.VistaPrincipalView;
