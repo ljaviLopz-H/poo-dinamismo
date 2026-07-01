@@ -4,7 +4,7 @@
  */
 package com.cesarlopez.controller;
 
-import com.kennethvelasquez.view.RegistroView;
+import com.cesarlopez.view.RegistroView;
 import java.util.ArrayList;
 import com.cesarlopez.model.Persona;
 import com.cesarlopez.model.Estudiante;

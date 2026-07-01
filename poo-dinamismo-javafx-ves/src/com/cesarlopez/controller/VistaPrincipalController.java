@@ -1,8 +1,8 @@
 
 package com.cesarlopez.controller;
 
-import com.kennethvelasquez.view.RegistroView;
-import com.kennethvelasquez.view.VistaPrincipalView;
+import com.cesarlopez.view.RegistroView;
+import com.cesarlopez.view.VistaPrincipalView;
 
 public class VistaPrincipalController {
     private final VistaPrincipalView vistaPrincipalView;
