@@ -6,9 +6,9 @@ package com.kennethvelasquez.controller;
 
 import com.kennethvelasquez.view.RegistroView;
 import java.util.ArrayList;
-import com.kennethvelasquez.model.Persona;
-import com.kennethvelasquez.model.Estudiante;
-import com.kennethvelasquez.model.Maestro;
+import com.cesarlopez.model.Persona;
+import com.cesarlopez.model.Estudiante;
+import com.cesarlopez.model.Maestro;
 import javafx.collections.FXCollections;
 
 public class RegistroController {
