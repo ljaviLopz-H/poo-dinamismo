@@ -186,4 +186,149 @@ public class RegistroView {
     public Pane getInstanciaPanel() {
         return instanciaPanel;
     }
+
+    public Label getLblNombres() {
+        return lblNombres;
+    }
+
+    public void setLblNombres(Label lblNombres) {
+        this.lblNombres = lblNombres;
+    }
+
+    public Label getLblApellidos() {
+        return lblApellidos;
+    }
+
+    public void setLblApellidos(Label lblApellidos) {
+        this.lblApellidos = lblApellidos;
+    }
+
+    public TextField getTxtNombres() {
+        return txtNombres;
+    }
+
+    public void setTxtNombres(TextField txtNombres) {
+        this.txtNombres = txtNombres;
+    }
+
+    public TextField getTxtApellidos() {
+        return txtApellidos;
+    }
+
+    public void setTxtApellidos(TextField txtApellidos) {
+        this.txtApellidos = txtApellidos;
+    }
+
+    public Label getLblGradoEstudiante() {
+        return lblGradoEstudiante;
+    }
+
+    public void setLblGradoEstudiante(Label lblGradoEstudiante) {
+        this.lblGradoEstudiante = lblGradoEstudiante;
+    }
+
+    public Label getLblnumeroCarne() {
+        return lblnumeroCarne;
+    }
+
+    public void setLblnumeroCarne(Label lblnumeroCarne) {
+        this.lblnumeroCarne = lblnumeroCarne;
+    }
+
+    public Label getLblAprobado() {
+        return lblAprobado;
+    }
+
+    public void setLblAprobado(Label lblAprobado) {
+        this.lblAprobado = lblAprobado;
+    }
+
+    public TextField getTxtGradoEstudiante() {
+        return txtGradoEstudiante;
+    }
+
+    public void setTxtGradoEstudiante(TextField txtGradoEstudiante) {
+        this.txtGradoEstudiante = txtGradoEstudiante;
+    }
+
+    public TextField getTxtNumeroCarne() {
+        return txtNumeroCarne;
+    }
+
+    public void setTxtNumeroCarne(TextField txtNumeroCarne) {
+        this.txtNumeroCarne = txtNumeroCarne;
+    }
+
+    public RadioButton getRbAprobado() {
+        return rbAprobado;
+    }
+
+    public void setRbAprobado(RadioButton rbAprobado) {
+        this.rbAprobado = rbAprobado;
+    }
+
+    public Label getLblActivo() {
+        return lblActivo;
+    }
+
+    public void setLblActivo(Label lblActivo) {
+        this.lblActivo = lblActivo;
+    }
+
+    public Label getLblCurso() {
+        return lblCurso;
+    }
+
+    public void setLblCurso(Label lblCurso) {
+        this.lblCurso = lblCurso;
+    }
+
+    public Label getLblGradoMaestro() {
+        return lblGradoMaestro;
+    }
+
+    public void setLblGradoMaestro(Label lblGradoMaestro) {
+        this.lblGradoMaestro = lblGradoMaestro;
+    }
+
+    public TextField getTxtGradoMaestro() {
+        return txtGradoMaestro;
+    }
+
+    public void setTxtGradoMaestro(TextField txtGradoMaestro) {
+        this.txtGradoMaestro = txtGradoMaestro;
+    }
+
+    public TextField getTxtCurso() {
+        return txtCurso;
+    }
+
+    public void setTxtCurso(TextField txtCurso) {
+        this.txtCurso = txtCurso;
+    }
+
+    public CheckBox getCbActivo() {
+        return cbActivo;
+    }
+
+    public void setCbActivo(CheckBox cbActivo) {
+        this.cbActivo = cbActivo;
+    }
+
+    public Button getBtnGuardar() {
+        return btnGuardar;
+    }
+
+    public void setBtnGuardar(Button btnGuardar) {
+        this.btnGuardar = btnGuardar;
+    }
+
+    public Button getBtnLimpiar() {
+        return btnLimpiar;
+    }
+
+    public void setBtnLimpiar(Button btnLimpiar) {
+        this.btnLimpiar = btnLimpiar;
+    }
+    
 }
