@@ -3,7 +3,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 package com.cesarlopez.controller;
-
+// buen trabajo 
 import com.cesarlopez.view.RegistroView;
 import java.util.ArrayList;
 import com.cesarlopez.model.Persona;
@@ -47,7 +47,7 @@ public class RegistroController {
         );
     }
 
-    public void construirAcciones() {
+    public void construirAcciones() { 
         this.registroView.getCmbTipoPersona().setOnAction(
                 (evento) -> {
                     validarCampos(this.registroView.getCmbTipoPersona().getValue());
